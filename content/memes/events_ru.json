@@ -1,0 +1,246 @@
+{
+  "pack_id": "base_ru_2034",
+  "version": 1,
+  "events": [
+    {
+      "id": "speed_throttling",
+      "title": "ЗАМЕДЛЕНИЕ МАРШРУТКИ",
+      "description": "По заявке лежачего полицейского скорость ограничена до 15 км/ч на 20 секунд.",
+      "category": "Danger",
+      "weight": 0.9,
+      "cooldown": 120,
+      "duration": 20,
+      "conditions": {
+        "min_distance": 200
+      },
+      "effect_id": "SPEED_THROTTLING",
+      "counterplay_hint": "Предъявите талон РКН или переждите ограничение.",
+      "severity": 2,
+      "enabled": true
+    },
+    {
+      "id": "white_list",
+      "title": "БЕЛЫЕ СПИСКИ",
+      "description": "Работают только отечественные детали. Остальным предложено подтвердить место рождения.",
+      "category": "Bureaucracy",
+      "weight": 0.8,
+      "cooldown": 100,
+      "duration": 24,
+      "conditions": {
+        "min_distance": 300
+      },
+      "effect_id": "WHITE_LIST",
+      "counterplay_hint": "Ставьте местные детали или дождитесь отмены списка.",
+      "severity": 2,
+      "enabled": true
+    },
+    {
+      "id": "max_integration",
+      "title": "МАКСИМАЛЬНАЯ ИНТЕГРАЦИЯ",
+      "description": "На магнитолу установлено приложение «МАКСИМУМ». В чат подъезда добавлены все четыре колеса.",
+      "category": "Comedy",
+      "weight": 1.3,
+      "cooldown": 90,
+      "duration": 16,
+      "conditions": {
+        "min_distance": 80
+      },
+      "effect_id": "MAX_INTEGRATION",
+      "counterplay_hint": "Не отвлекайтесь на сообщения от заднего левого.",
+      "severity": 0,
+      "enabled": true
+    },
+    {
+      "id": "gosuslugi_down",
+      "title": "ГОСУСЛУГИ НЕДОСТУПНЫ",
+      "description": "Вам выдана справка о невозможности получить справку. Печать временно недоступна.",
+      "category": "Bureaucracy",
+      "weight": 1.1,
+      "cooldown": 100,
+      "duration": 15,
+      "conditions": {
+        "min_distance": 80
+      },
+      "effect_id": "GOSUSLUGI_DOWN",
+      "counterplay_hint": "Сохраните бумажку и продолжайте рейс.",
+      "severity": 0,
+      "enabled": true
+    },
+    {
+      "id": "util_fee",
+      "title": "УТИЛЬСБОР",
+      "description": "Импортные запчасти подорожали. Сбор за утилизацию начислен заранее, пока есть с кого брать.",
+      "category": "Bureaucracy",
+      "weight": 0.9,
+      "cooldown": 115,
+      "duration": 25,
+      "conditions": {
+        "min_distance": 350
+      },
+      "effect_id": "UTIL_FEE",
+      "counterplay_hint": "Ремонтируйте старые узлы или ищите отечественные.",
+      "severity": 1,
+      "enabled": true
+    },
+    {
+      "id": "dynamic_fuel_price",
+      "title": "ДИНАМИЧЕСКОЕ ЦЕНООБРАЗОВАНИЕ",
+      "description": "Колонка заглянула в бак. Чем меньше осталось топлива, тем дороже литр.",
+      "category": "Resource",
+      "weight": 1,
+      "cooldown": 95,
+      "duration": 28,
+      "conditions": {
+        "min_distance": 450
+      },
+      "effect_id": "DYNAMIC_FUEL_PRICE",
+      "counterplay_hint": "Долейте бензин из канистры до покупки.",
+      "severity": 1,
+      "enabled": true
+    },
+    {
+      "id": "fraud_call",
+      "title": "БОРЬБА С МОШЕННИКАМИ",
+      "description": "«Алло, отдел безопасности маршрутки. С вашего сиденья пытаются встать. Это вы?»",
+      "category": "Comedy",
+      "weight": 1.35,
+      "cooldown": 80,
+      "duration": 12,
+      "conditions": {
+        "min_distance": 65
+      },
+      "effect_id": "FRAUD_CALL",
+      "counterplay_hint": "Положите трубку. Не называйте номер маршрута.",
+      "severity": 0,
+      "enabled": true
+    },
+    {
+      "id": "import_substitution",
+      "title": "ИМПОРТОЗАМЕЩЕНИЕ",
+      "description": "Завод предлагает местный аналог детали. Характеристики определяются жеребьёвкой после установки.",
+      "category": "Resource",
+      "weight": 1.1,
+      "cooldown": 95,
+      "duration": 18,
+      "conditions": {
+        "min_distance": 240
+      },
+      "effect_id": "IMPORT_SUBSTITUTION",
+      "counterplay_hint": "Сверьте состояние узлов и держите ключ под рукой.",
+      "severity": 1,
+      "enabled": true
+    },
+    {
+      "id": "toll_road",
+      "title": "ПЛАТНАЯ ДОРОГА",
+      "description": "Автоматический шлагбаум перешёл на самоокупаемость. У обочины пока выходной.",
+      "category": "Bureaucracy",
+      "weight": 0.8,
+      "cooldown": 130,
+      "duration": 25,
+      "conditions": {
+        "min_distance": 400
+      },
+      "effect_id": "TOLL_ROAD",
+      "counterplay_hint": "Заплатите 50 ₽ у терминала или объедьте по обочине.",
+      "severity": 1,
+      "enabled": true
+    },
+    {
+      "id": "tech_works",
+      "title": "ТЕХНИЧЕСКИЕ РАБОТЫ",
+      "description": "Навигатор перепутал въезд и выезд. Дорожники уже меняют их местами.",
+      "category": "Anomaly",
+      "weight": 1,
+      "cooldown": 90,
+      "duration": 18,
+      "conditions": {
+        "min_distance": 150
+      },
+      "effect_id": "TECH_WORKS",
+      "counterplay_hint": "Сверяйтесь с дорожными знаками, стрелка врёт.",
+      "severity": 1,
+      "enabled": true
+    },
+    {
+      "id": "recommendation_swamp",
+      "title": "РЕКОМЕНДАТЕЛЬНЫЕ АЛГОРИТМЫ",
+      "description": "Вы задержали взгляд на луже. Навигатор проложил маршрут до ближайшего болота.",
+      "category": "Anomaly",
+      "weight": 1.1,
+      "cooldown": 100,
+      "duration": 22,
+      "conditions": {
+        "min_distance": 180
+      },
+      "effect_id": "RECOMMENDATION_SWAMP",
+      "counterplay_hint": "Держитесь асфальта. У болота нет обратных рейсов.",
+      "severity": 1,
+      "enabled": true
+    },
+    {
+      "id": "seat_heating_sub",
+      "title": "НОВАЯ ПОДПИСКА",
+      "description": "Подогрев сиденья требует оплаты в рублях. Пробный период закончился под левой ногой.",
+      "category": "Comedy",
+      "weight": 1.2,
+      "cooldown": 100,
+      "duration": 15,
+      "conditions": {
+        "min_distance": 120
+      },
+      "effect_id": "SEAT_HEATING_SUB",
+      "counterplay_hint": "Проверьте кассу. Ковёр греет без подписки.",
+      "severity": 0,
+      "enabled": true
+    },
+    {
+      "id": "pvz_glitch",
+      "title": "СБОЙ В ПВЗ",
+      "description": "Десятки случайных посылок доставлены на дорогу. В графе «получатель» указан асфальт.",
+      "category": "Resource",
+      "weight": 1.4,
+      "cooldown": 110,
+      "duration": 20,
+      "conditions": {
+        "min_distance": 180
+      },
+      "effect_id": "PVZ_GLITCH",
+      "counterplay_hint": "Сбавьте скорость и подберите полезный груз.",
+      "severity": 0,
+      "enabled": true
+    },
+    {
+      "id": "indexation",
+      "title": "ИНДЕКСАЦИЯ",
+      "description": "Пока вы стояли на остановке, цены на товары подскочили. Сдача осталась прежней.",
+      "category": "Bureaucracy",
+      "weight": 1.2,
+      "cooldown": 100,
+      "duration": 19,
+      "conditions": {
+        "min_distance": 100
+      },
+      "effect_id": "INDEXATION",
+      "counterplay_hint": "Проверьте ценники перед покупкой.",
+      "severity": 1,
+      "enabled": true
+    },
+    {
+      "id": "document_check",
+      "title": "ПРОВЕРКА ДОКУМЕНТОВ",
+      "description": "Робот-доставщик требует справку о наличии колёс. Пересчитать их мешает регламент.",
+      "category": "Danger",
+      "weight": 0.9,
+      "cooldown": 115,
+      "duration": 30,
+      "conditions": {
+        "min_distance": 260
+      },
+      "effect_id": "DOCUMENT_CHECK",
+      "counterplay_hint": "Предъявите справку о колёсах или уходите от погони.",
+      "severity": 2,
+      "enabled": true
+    }
+  ]
+}

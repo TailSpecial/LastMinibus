@@ -1,0 +1,33 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Godot-specific ignores
+*.translation
+
+# Mono / C# (unused)
+.mono/
+data_*/
+mono_crash.*.json
+
+# Export & build artifacts
+export/
+exports/
+build/
+*.exe
+*.pck
+*.zip
+*.dmg
+*.app/
+
+# Local test temp files & logs
+tests/.qa_*
+*.log
+*.tmp
+
+# OS & editor junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/

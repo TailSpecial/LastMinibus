@@ -1,0 +1,96 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://vehicle/minibus.gd" id="1_bus"]
+[ext_resource type="Script" path="res://vehicle/vehicle_controller.gd" id="2_drive"]
+[ext_resource type="Script" path="res://vehicle/components/part_slot_manager.gd" id="3_parts"]
+[ext_resource type="Script" path="res://vehicle/components/fuel_system.gd" id="4_fuel"]
+[ext_resource type="Script" path="res://vehicle/damage/damage_system.gd" id="5_damage"]
+[ext_resource type="Script" path="res://vehicle/seats/seat_zone.gd" id="6_seats"]
+[ext_resource type="Script" path="res://vehicle/suspension/raycast_wheel.gd" id="7_wheel"]
+
+[sub_resource type="BoxShape3D" id="Body"]
+size = Vector3(2.03, 1.86, 4.25)
+
+[sub_resource type="BoxShape3D" id="Nose"]
+size = Vector3(1.97, 0.88, 1.04)
+
+[node name="Minibus" type="RigidBody3D" groups=["minibus"]]
+mass = 2200.0
+center_of_mass_mode = 1
+center_of_mass = Vector3(0, 0.66, 0)
+collision_layer = 2
+collision_mask = 33
+continuous_cd = true
+can_sleep = false
+contact_monitor = true
+max_contacts_reported = 8
+linear_damp = 0.02
+angular_damp = 0.45
+script = ExtResource("1_bus")
+
+[node name="Body" type="CollisionShape3D" parent="."]
+position = Vector3(0, 1.31, 0.485)
+shape = SubResource("Body")
+
+[node name="Nose" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.82, -2.16)
+shape = SubResource("Nose")
+
+[node name="VehicleController" type="Node" parent="."]
+script = ExtResource("2_drive")
+
+[node name="PartSlotManager" type="Node" parent="."]
+script = ExtResource("3_parts")
+
+[node name="FuelSystem" type="Node" parent="."]
+script = ExtResource("4_fuel")
+
+[node name="DamageSystem" type="Node" parent="."]
+script = ExtResource("5_damage")
+
+[node name="SeatZone" type="Node3D" parent="."]
+script = ExtResource("6_seats")
+
+[node name="Coachwork" type="Node3D" parent="."]
+
+[node name="SideDoor" type="Node3D" parent="."]
+position = Vector3(1.01, 0, 0.16)
+
+[node name="Hood" type="Node3D" parent="."]
+position = Vector3(0, 1.32, -1.88)
+
+[node name="WheelFL" type="RayCast3D" parent="."]
+position = Vector3(-0.91, 0.815, -1.68)
+target_position = Vector3(0, -1.03, 0)
+collision_mask = 1
+script = ExtResource("7_wheel")
+slot_id = &"WheelFL"
+is_steerable = true
+is_left = true
+
+[node name="WheelFR" type="RayCast3D" parent="."]
+position = Vector3(0.91, 0.815, -1.68)
+target_position = Vector3(0, -1.03, 0)
+collision_mask = 1
+script = ExtResource("7_wheel")
+slot_id = &"WheelFR"
+is_steerable = true
+is_left = false
+
+[node name="WheelRL" type="RayCast3D" parent="."]
+position = Vector3(-0.91, 0.815, 1.68)
+target_position = Vector3(0, -1.03, 0)
+collision_mask = 1
+script = ExtResource("7_wheel")
+slot_id = &"WheelRL"
+is_steerable = false
+is_left = true
+
+[node name="WheelRR" type="RayCast3D" parent="."]
+position = Vector3(0.91, 0.815, 1.68)
+target_position = Vector3(0, -1.03, 0)
+collision_mask = 1
+script = ExtResource("7_wheel")
+slot_id = &"WheelRR"
+is_steerable = false
+is_left = false
